@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fr-rib-check"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+description = "Check one saved French RIB and require a modulus-97 remainder of zero."
+keywords = ["rib", "french-rib", "modulus-97", "bank-code", "check-digits", "account-number"]
+dependencies = []
+
+[project.scripts]
+fr-rib-check = "fr_rib_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/fr-rib-check"
+Repository = "https://github.com/bde-labs/fr-rib-check"
+Issues = "https://github.com/bde-labs/fr-rib-check/issues"
+
+[tool.setuptools]
+packages = ["fr_rib_check"]
